@@ -1,7 +1,7 @@
-const express = require('express');
+const app = require('./src/app.js');
 
-const app = express();
+let port = 3000;
 
-app.listen(3000, ()=>{
-    console.log("server is runing");
+app.listen(port, ()=>{
+    console.log(`server is runing on port ${port}`);
 })

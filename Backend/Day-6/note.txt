@@ -1,0 +1,19 @@
+Status code: frontend ko error smjhane ke liye
+
+401-unauthorized
+200-sucess/creat
+201-create
+404-not found
+500-internet server error
+
+Backend<----------(mongoose)------------>DB
+frontend<---------(DOM)---------------->Backend
+
+Frontend pages(react-routing)-> 
+
+1)Name -> route -> /home
+2)Product -> route -> /Product
+3) Abbout -> route -> /About
+4) Message -> route -> /message
+
+express-router: router ek express ka method hai jo hmare path ko main file se connect krta hai
